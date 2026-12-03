@@ -95,16 +95,19 @@
     "Orbital Mechanics & Gyroscopic Stability | 100 Saal Purana Physics Qanoon Jo Aaj Bhi Aapki Jeb Bachata Hai | Ep-93",
     "a tired mother and her teenage daughter | a university canteen on a rainy afternoon | a few gentle words can save someone's broken heart",
     "a wealthy young businessman and an old security guard | a small watch repair shop in an old market | honesty when nobody is watching brings lasting barakah",
-    "a wealthy young businessman and an old security guard | a quiet evening train compartment | patience during hardship silently builds your strength"
+    "a wealthy young businessman and an old security guard | a quiet evening train compartment | patience during hardship silently builds your strength",
+    "a young doctor and a wise elderly patient | a corporate office right after closing hours | forgiving others frees your own heart from heavy weight"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
     "Watchman Ki Ek Baat | Asli Kamyabi Kya Hai?",
-    "Kharab Aam Aur Imandari Ki Barkat | Moral Story"
+    "Kharab Aam Aur Imandari Ki Barkat | Moral Story",
+    "Toota Hua Cup Aur Asli Izzat | Heart-Touching Moral Story"
   ],
   "used_fallbacks": [
     "fb_tailor_anger",
     "fb_watchman_respect",
-    "fb_honest_fruit_seller"
+    "fb_honest_fruit_seller",
+    "fb_chai_bill"
   ]
 }
