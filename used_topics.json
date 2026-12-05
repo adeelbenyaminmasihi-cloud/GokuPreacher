@@ -98,7 +98,8 @@
     "a wealthy young businessman and an old security guard | a quiet evening train compartment | patience during hardship silently builds your strength",
     "a young doctor and a wise elderly patient | a corporate office right after closing hours | forgiving others frees your own heart from heavy weight",
     "a retired school teacher and a successful former student | a peaceful park bench during sunset | anger destroys in one minute what took years to build",
-    "a young doctor and a wise elderly patient | a small watch repair shop in an old market | anger destroys in one minute what took years to build"
+    "a young doctor and a wise elderly patient | a small watch repair shop in an old market | anger destroys in one minute what took years to build",
+    "a college student and an old rickshaw driver | a university canteen on a rainy afternoon | real success is humility after reaching the top"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -108,6 +109,7 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_watchman_respect"
+    "fb_watchman_respect",
+    "fb_honest_fruit_seller"
   ]
 }
