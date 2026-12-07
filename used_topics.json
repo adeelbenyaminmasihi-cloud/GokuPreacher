@@ -102,7 +102,8 @@
     "a college student and an old rickshaw driver | a university canteen on a rainy afternoon | real success is humility after reaching the top",
     "a hurried traveler and a humble roadside vendor | the back seat of a rickshaw stuck in traffic | helping someone without expecting credit is the purest victory",
     "a college student and an old rickshaw driver | a local grocery store at the end of the month | helping someone without expecting credit is the purest victory",
-    "a proud manager and a quiet junior employee | a peaceful park bench during sunset | gratitude turns what we already have into enough"
+    "a proud manager and a quiet junior employee | a peaceful park bench during sunset | gratitude turns what we already have into enough",
+    "a wealthy young businessman and an old security guard | a university canteen on a rainy afternoon | listening with empathy heals more than giving advice"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -112,10 +113,6 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_watchman_respect",
-    "fb_honest_fruit_seller",
-    "fb_tailor_anger",
-    "fb_father_phone",
-    "fb_chai_bill"
+    "fb_tailor_anger"
   ]
 }
