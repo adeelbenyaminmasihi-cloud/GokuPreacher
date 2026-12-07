@@ -103,7 +103,8 @@
     "a hurried traveler and a humble roadside vendor | the back seat of a rickshaw stuck in traffic | helping someone without expecting credit is the purest victory",
     "a college student and an old rickshaw driver | a local grocery store at the end of the month | helping someone without expecting credit is the purest victory",
     "a proud manager and a quiet junior employee | a peaceful park bench during sunset | gratitude turns what we already have into enough",
-    "a wealthy young businessman and an old security guard | a university canteen on a rainy afternoon | listening with empathy heals more than giving advice"
+    "a wealthy young businessman and an old security guard | a university canteen on a rainy afternoon | listening with empathy heals more than giving advice",
+    "a frustrated newlywed husband and his calm grandfather | a crowded hospital waiting room | respecting parents while they are still with us"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -113,6 +114,7 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_tailor_anger"
+    "fb_tailor_anger",
+    "fb_honest_fruit_seller"
   ]
 }
