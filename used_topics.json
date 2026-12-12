@@ -110,7 +110,8 @@
     "an elderly father and his busy adult son | a crowded hospital waiting room | forgiving others frees your own heart from heavy weight",
     "a wealthy young businessman and an old security guard | a railway platform before dawn | real success is humility after reaching the top",
     "an elderly father and his busy adult son | a local grocery store at the end of the month | a few gentle words can save someone's broken heart",
-    "a retired school teacher and a successful former student | the back seat of a rickshaw stuck in traffic | honesty when nobody is watching brings lasting barakah"
+    "a retired school teacher and a successful former student | the back seat of a rickshaw stuck in traffic | honesty when nobody is watching brings lasting barakah",
+    "a stressed office worker and a cheerful chai wala | a small watch repair shop in an old market | respecting parents while they are still with us"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -122,6 +123,7 @@
   "used_fallbacks": [
     "fb_father_phone",
     "fb_honest_fruit_seller",
-    "fb_tailor_anger"
+    "fb_tailor_anger",
+    "fb_chai_bill"
   ]
 }
