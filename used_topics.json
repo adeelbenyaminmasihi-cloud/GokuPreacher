@@ -112,7 +112,8 @@
     "an elderly father and his busy adult son | a local grocery store at the end of the month | a few gentle words can save someone's broken heart",
     "a retired school teacher and a successful former student | the back seat of a rickshaw stuck in traffic | honesty when nobody is watching brings lasting barakah",
     "a stressed office worker and a cheerful chai wala | a small watch repair shop in an old market | respecting parents while they are still with us",
-    "a college student and an old rickshaw driver | a small watch repair shop in an old market | a few gentle words can save someone's broken heart"
+    "a college student and an old rickshaw driver | a small watch repair shop in an old market | a few gentle words can save someone's broken heart",
+    "two childhood friends meeting after ten years | a small watch repair shop in an old market | forgiving others frees your own heart from heavy weight"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -122,10 +123,6 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_father_phone",
-    "fb_honest_fruit_seller",
-    "fb_tailor_anger",
-    "fb_chai_bill",
-    "fb_watchman_respect"
+    "fb_father_phone"
   ]
 }
