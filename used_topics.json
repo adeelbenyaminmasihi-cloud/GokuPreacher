@@ -114,7 +114,8 @@
     "a stressed office worker and a cheerful chai wala | a small watch repair shop in an old market | respecting parents while they are still with us",
     "a college student and an old rickshaw driver | a small watch repair shop in an old market | a few gentle words can save someone's broken heart",
     "two childhood friends meeting after ten years | a small watch repair shop in an old market | forgiving others frees your own heart from heavy weight",
-    "a proud manager and a quiet junior employee | a quiet rain-soaked bus stop at dusk | keeping small promises defines a person's real character"
+    "a proud manager and a quiet junior employee | a quiet rain-soaked bus stop at dusk | keeping small promises defines a person's real character",
+    "a wealthy young businessman and an old security guard | a local grocery store at the end of the month | listening with empathy heals more than giving advice"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -125,6 +126,7 @@
   ],
   "used_fallbacks": [
     "fb_father_phone",
-    "fb_tailor_anger"
+    "fb_tailor_anger",
+    "fb_honest_fruit_seller"
   ]
 }
