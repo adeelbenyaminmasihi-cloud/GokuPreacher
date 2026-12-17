@@ -117,7 +117,8 @@
     "a proud manager and a quiet junior employee | a quiet rain-soaked bus stop at dusk | keeping small promises defines a person's real character",
     "a wealthy young businessman and an old security guard | a local grocery store at the end of the month | listening with empathy heals more than giving advice",
     "a wealthy young businessman and an old security guard | a local grocery store at the end of the month | quiet kindness always finds its way back to you",
-    "a stressed office worker and a cheerful chai wala | a local grocery store at the end of the month | never judge someone's worth by their clothes or status"
+    "a stressed office worker and a cheerful chai wala | a local grocery store at the end of the month | never judge someone's worth by their clothes or status",
+    "a wealthy young businessman and an old security guard | the back seat of a rickshaw stuck in traffic | patience during hardship silently builds your strength"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -127,10 +128,6 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_father_phone",
-    "fb_tailor_anger",
-    "fb_honest_fruit_seller",
-    "fb_chai_bill",
-    "fb_watchman_respect"
+    "fb_honest_fruit_seller"
   ]
 }
