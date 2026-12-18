@@ -119,7 +119,8 @@
     "a wealthy young businessman and an old security guard | a local grocery store at the end of the month | quiet kindness always finds its way back to you",
     "a stressed office worker and a cheerful chai wala | a local grocery store at the end of the month | never judge someone's worth by their clothes or status",
     "a wealthy young businessman and an old security guard | the back seat of a rickshaw stuck in traffic | patience during hardship silently builds your strength",
-    "two childhood friends meeting after ten years | a peaceful park bench during sunset | quiet kindness always finds its way back to you"
+    "two childhood friends meeting after ten years | a peaceful park bench during sunset | quiet kindness always finds its way back to you",
+    "a retired school teacher and a successful former student | a quiet evening train compartment | never judge someone's worth by their clothes or status"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -130,6 +131,7 @@
   ],
   "used_fallbacks": [
     "fb_honest_fruit_seller",
-    "fb_tailor_anger"
+    "fb_tailor_anger",
+    "fb_watchman_respect"
   ]
 }
