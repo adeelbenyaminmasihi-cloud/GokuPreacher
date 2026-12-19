@@ -123,7 +123,8 @@
     "a retired school teacher and a successful former student | a quiet evening train compartment | never judge someone's worth by their clothes or status",
     "a hurried traveler and a humble roadside vendor | a university canteen on a rainy afternoon | honesty when nobody is watching brings lasting barakah",
     "a tired mother and her teenage daughter | a quiet evening train compartment | a few gentle words can save someone's broken heart",
-    "a retired school teacher and a successful former student | a humble fruit cart in a narrow bazaar | gratitude turns what we already have into enough"
+    "a retired school teacher and a successful former student | a humble fruit cart in a narrow bazaar | gratitude turns what we already have into enough",
+    "a young doctor and a wise elderly patient | a railway platform before dawn | honesty when nobody is watching brings lasting barakah"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -133,6 +134,7 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_chai_bill"
+    "fb_chai_bill",
+    "fb_tailor_anger"
   ]
 }
