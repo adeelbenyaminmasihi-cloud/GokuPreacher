@@ -122,7 +122,8 @@
     "two childhood friends meeting after ten years | a peaceful park bench during sunset | quiet kindness always finds its way back to you",
     "a retired school teacher and a successful former student | a quiet evening train compartment | never judge someone's worth by their clothes or status",
     "a hurried traveler and a humble roadside vendor | a university canteen on a rainy afternoon | honesty when nobody is watching brings lasting barakah",
-    "a tired mother and her teenage daughter | a quiet evening train compartment | a few gentle words can save someone's broken heart"
+    "a tired mother and her teenage daughter | a quiet evening train compartment | a few gentle words can save someone's broken heart",
+    "a retired school teacher and a successful former student | a humble fruit cart in a narrow bazaar | gratitude turns what we already have into enough"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -132,10 +133,6 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_honest_fruit_seller",
-    "fb_tailor_anger",
-    "fb_watchman_respect",
-    "fb_father_phone",
     "fb_chai_bill"
   ]
 }
