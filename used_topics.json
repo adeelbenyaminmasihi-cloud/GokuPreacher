@@ -125,7 +125,8 @@
     "a tired mother and her teenage daughter | a quiet evening train compartment | a few gentle words can save someone's broken heart",
     "a retired school teacher and a successful former student | a humble fruit cart in a narrow bazaar | gratitude turns what we already have into enough",
     "a young doctor and a wise elderly patient | a railway platform before dawn | honesty when nobody is watching brings lasting barakah",
-    "a frustrated newlywed husband and his calm grandfather | the back seat of a rickshaw stuck in traffic | forgiving others frees your own heart from heavy weight"
+    "a frustrated newlywed husband and his calm grandfather | the back seat of a rickshaw stuck in traffic | forgiving others frees your own heart from heavy weight",
+    "a strict shopkeeper and a polite young boy | a busy city street corner near a bakery | respecting parents while they are still with us"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -137,6 +138,7 @@
   "used_fallbacks": [
     "fb_chai_bill",
     "fb_tailor_anger",
-    "fb_watchman_respect"
+    "fb_watchman_respect",
+    "fb_honest_fruit_seller"
   ]
 }
