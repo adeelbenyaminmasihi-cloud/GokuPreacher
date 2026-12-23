@@ -132,7 +132,8 @@
     "an elderly father and his busy adult son | the back seat of a rickshaw stuck in traffic | quiet kindness always finds its way back to you",
     "a wealthy young businessman and an old security guard | a corporate office right after closing hours | time spent with loved ones can never be bought back",
     "a hurried traveler and a humble roadside vendor | an old neighborhood tailor shop | helping someone without expecting credit is the purest victory",
-    "a tired mother and her teenage daughter | a railway platform before dawn | gratitude turns what we already have into enough"
+    "a tired mother and her teenage daughter | a railway platform before dawn | gratitude turns what we already have into enough",
+    "a frustrated newlywed husband and his calm grandfather | a quiet evening train compartment | honesty when nobody is watching brings lasting barakah"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -142,10 +143,6 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_chai_bill",
-    "fb_tailor_anger",
-    "fb_watchman_respect",
-    "fb_father_phone",
-    "fb_honest_fruit_seller"
+    "fb_tailor_anger"
   ]
 }
