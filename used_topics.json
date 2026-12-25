@@ -138,7 +138,8 @@
     "an elderly father and his busy adult son | an old neighborhood tailor shop | honesty when nobody is watching brings lasting barakah",
     "a frustrated newlywed husband and his calm grandfather | a corporate office right after closing hours | keeping small promises defines a person's real character",
     "two childhood friends meeting after ten years | a busy city street corner near a bakery | anger destroys in one minute what took years to build",
-    "a stressed office worker and a cheerful chai wala | a crowded hospital waiting room | respecting parents while they are still with us"
+    "a stressed office worker and a cheerful chai wala | a crowded hospital waiting room | respecting parents while they are still with us",
+    "two childhood friends meeting after ten years | a crowded hospital waiting room | honesty when nobody is watching brings lasting barakah"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -148,6 +149,7 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_tailor_anger"
+    "fb_tailor_anger",
+    "fb_honest_fruit_seller"
   ]
 }
