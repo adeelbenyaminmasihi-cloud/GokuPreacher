@@ -140,7 +140,8 @@
     "two childhood friends meeting after ten years | a busy city street corner near a bakery | anger destroys in one minute what took years to build",
     "a stressed office worker and a cheerful chai wala | a crowded hospital waiting room | respecting parents while they are still with us",
     "two childhood friends meeting after ten years | a crowded hospital waiting room | honesty when nobody is watching brings lasting barakah",
-    "two childhood friends meeting after ten years | a university canteen on a rainy afternoon | gratitude turns what we already have into enough"
+    "two childhood friends meeting after ten years | a university canteen on a rainy afternoon | gratitude turns what we already have into enough",
+    "a stressed office worker and a cheerful chai wala | a quiet rain-soaked bus stop at dusk | a few gentle words can save someone's broken heart"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -152,6 +153,7 @@
   "used_fallbacks": [
     "fb_tailor_anger",
     "fb_honest_fruit_seller",
-    "fb_watchman_respect"
+    "fb_watchman_respect",
+    "fb_father_phone"
   ]
 }
