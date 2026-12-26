@@ -143,7 +143,8 @@
     "two childhood friends meeting after ten years | a university canteen on a rainy afternoon | gratitude turns what we already have into enough",
     "a stressed office worker and a cheerful chai wala | a quiet rain-soaked bus stop at dusk | a few gentle words can save someone's broken heart",
     "two childhood friends meeting after ten years | a busy city street corner near a bakery | time spent with loved ones can never be bought back",
-    "a stressed office worker and a cheerful chai wala | a railway platform before dawn | a few gentle words can save someone's broken heart"
+    "a stressed office worker and a cheerful chai wala | a railway platform before dawn | a few gentle words can save someone's broken heart",
+    "a young doctor and a wise elderly patient | a quiet rain-soaked bus stop at dusk | patience during hardship silently builds your strength"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -153,6 +154,7 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_watchman_respect"
+    "fb_watchman_respect",
+    "fb_chai_bill"
   ]
 }
