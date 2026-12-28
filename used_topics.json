@@ -148,7 +148,8 @@
     "a tired mother and her teenage daughter | the back seat of a rickshaw stuck in traffic | quiet kindness always finds its way back to you",
     "a tired mother and her teenage daughter | a university canteen on a rainy afternoon | quiet kindness always finds its way back to you",
     "a hurried traveler and a humble roadside vendor | a corporate office right after closing hours | gratitude turns what we already have into enough",
-    "a college student and an old rickshaw driver | an old neighborhood tailor shop | true wealth is peace of heart, not what we show off"
+    "a college student and an old rickshaw driver | an old neighborhood tailor shop | true wealth is peace of heart, not what we show off",
+    "an elderly father and his busy adult son | a humble fruit cart in a narrow bazaar | never judge someone's worth by their clothes or status"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -158,6 +159,7 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_watchman_respect"
+    "fb_watchman_respect",
+    "fb_honest_fruit_seller"
   ]
 }
