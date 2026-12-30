@@ -151,7 +151,8 @@
     "a college student and an old rickshaw driver | an old neighborhood tailor shop | true wealth is peace of heart, not what we show off",
     "an elderly father and his busy adult son | a humble fruit cart in a narrow bazaar | never judge someone's worth by their clothes or status",
     "a retired school teacher and a successful former student | a peaceful park bench during sunset | keeping small promises defines a person's real character",
-    "a college student and an old rickshaw driver | a corporate office right after closing hours | time spent with loved ones can never be bought back"
+    "a college student and an old rickshaw driver | a corporate office right after closing hours | time spent with loved ones can never be bought back",
+    "a proud manager and a quiet junior employee | a busy city street corner near a bakery | patience during hardship silently builds your strength"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -164,6 +165,7 @@
     "fb_watchman_respect",
     "fb_honest_fruit_seller",
     "fb_father_phone",
-    "fb_chai_bill"
+    "fb_chai_bill",
+    "fb_tailor_anger"
   ]
 }
