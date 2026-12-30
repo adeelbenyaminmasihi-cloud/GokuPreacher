@@ -153,7 +153,8 @@
     "a retired school teacher and a successful former student | a peaceful park bench during sunset | keeping small promises defines a person's real character",
     "a college student and an old rickshaw driver | a corporate office right after closing hours | time spent with loved ones can never be bought back",
     "a proud manager and a quiet junior employee | a busy city street corner near a bakery | patience during hardship silently builds your strength",
-    "a hurried traveler and a humble roadside vendor | a university canteen on a rainy afternoon | gratitude turns what we already have into enough"
+    "a hurried traveler and a humble roadside vendor | a university canteen on a rainy afternoon | gratitude turns what we already have into enough",
+    "a hurried traveler and a humble roadside vendor | a busy city street corner near a bakery | honesty when nobody is watching brings lasting barakah"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -163,6 +164,7 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_tailor_anger"
+    "fb_tailor_anger",
+    "fb_father_phone"
   ]
 }
