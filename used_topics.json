@@ -157,7 +157,8 @@
     "a hurried traveler and a humble roadside vendor | a busy city street corner near a bakery | honesty when nobody is watching brings lasting barakah",
     "a strict shopkeeper and a polite young boy | a railway platform before dawn | helping someone without expecting credit is the purest victory",
     "a college student and an old rickshaw driver | a busy city street corner near a bakery | honesty when nobody is watching brings lasting barakah",
-    "a wealthy young businessman and an old security guard | a corporate office right after closing hours | real success is humility after reaching the top"
+    "a wealthy young businessman and an old security guard | a corporate office right after closing hours | real success is humility after reaching the top",
+    "an elderly father and his busy adult son | a small roadside chai dhaba late at night | real success is humility after reaching the top"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -167,10 +168,6 @@
     "Walid Ki Aakhri Call | Ek Minute Ki Dil Choo Lene Wali Kahani"
   ],
   "used_fallbacks": [
-    "fb_tailor_anger",
-    "fb_father_phone",
-    "fb_honest_fruit_seller",
-    "fb_chai_bill",
-    "fb_watchman_respect"
+    "fb_honest_fruit_seller"
   ]
 }
