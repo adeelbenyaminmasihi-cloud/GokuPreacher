@@ -159,7 +159,8 @@
     "a college student and an old rickshaw driver | a busy city street corner near a bakery | honesty when nobody is watching brings lasting barakah",
     "a wealthy young businessman and an old security guard | a corporate office right after closing hours | real success is humility after reaching the top",
     "an elderly father and his busy adult son | a small roadside chai dhaba late at night | real success is humility after reaching the top",
-    "a proud manager and a quiet junior employee | a crowded hospital waiting room | keeping small promises defines a person's real character"
+    "a proud manager and a quiet junior employee | a crowded hospital waiting room | keeping small promises defines a person's real character",
+    "a stressed office worker and a cheerful chai wala | a family dining table during a quiet dinner | helping someone without expecting credit is the purest victory"
   ],
   "used_titles": [
     "Gusse Ke Do Lafz | Dil Torne Se Pehle Soch Lein",
@@ -170,6 +171,7 @@
   ],
   "used_fallbacks": [
     "fb_honest_fruit_seller",
-    "fb_father_phone"
+    "fb_father_phone",
+    "fb_tailor_anger"
   ]
 }
